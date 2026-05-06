@@ -1,0 +1,20 @@
+{
+  "name": "xmla-schema-explorer",
+  "version": "1.0.0",
+  "description": "XMLA Schema Explorer — DSV, Cube & Tabular formats with ERD and AI SQL generation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
